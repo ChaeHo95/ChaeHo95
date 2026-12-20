@@ -32,4 +32,4 @@ const stack = {
 }
 ```
 
-[Portfolio](https://www.chaeho95.com/) / [LinkedIn](https://www.linkedin.com/in/choechaeho) / [Pull Requests](https://github.com/search?q=author%3AChaeHo95+is%3Apr+is%3Apublic&type=pullrequests)
+[Portfolio](https://www.chaeho95.com/) / [LinkedIn](https://www.linkedin.com/in/choechaeho) / [Pull Requests](https://github.com/search?q=author%3Achaeho95+is%3Apr+is%3Apublic+-user%3Achaeho95+-org%3Ayogosoda&type=pullrequests)
